@@ -36,8 +36,8 @@ The bot applies a **15-period Simple Moving Average (SMA) momentum crossover** o
 
 ## Live Benchmark Results
 
-- **Run Timestamp:** 2026-11-30 20:35:09
-- **Data Window:** 2026-11-29 20:35:00 -> 2026-11-30 20:33:30 (UTC)
+- **Run Timestamp:** 2026-11-30 21:42:49
+- **Data Window:** 2026-11-29 21:45:00 -> 2026-11-30 21:41:00 (UTC)
 - **Execution Status:** 8 completed trades - Final Position: 0 BTC (Flat)
 
 ```text
@@ -46,7 +46,7 @@ Total Trades Executed : 8
 Initial Starting Cash : $10,000.00
 Final Balance         : $9,969.15
 Net Profit / Loss     : $-30.85 (-0.31%)
-Buy-and-Hold PnL      : $-220.66
+Buy-and-Hold PnL      : $-60.80
 
 === DETAILED TRADE LOG ===
 Trade #01 | Buy: 2026-11-29 23:30:00 @ $59279.15 -> Sell: 2026-11-30 01:30:00 @ $59984.29 (PnL:$98.74)
